@@ -39,7 +39,6 @@ You have two options to access the repository:
 3. Wait until the installation is completed.
 
 ### Step 2: Activation
-Certainly, here's a shortened version for a GitHub README:
 
 1. **Unzip Activator.rar**: Extract the contents of `Activator.rar`.
 
